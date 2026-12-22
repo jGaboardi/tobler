@@ -837,14 +837,14 @@
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><code>Author: author: eli knaap
 
-Last updated: 2026-11-28
+Last updated: 2026-12-22
 
 Python implementation: CPython
-Python version       : 3.14.10
+Python version       : 3.14.11
 IPython version      : 9.19.1
 
-tobler   : 0.0.2.dev798+g154ba29d2
-geopandas: 1.2.0
+tobler   : 0.0.2.dev805+ga2e02af5c
+geopandas: 1.2.1
 </code></pre></div>
 </div>
 </div>
@@ -891,7 +891,7 @@ or<br />
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/f9812fc4e299b23bcabeda440c5fe0f3676d8868a535b9c3b10be7abfa7846e0.png" src="../_images/f9812fc4e299b23bcabeda440c5fe0f3676d8868a535b9c3b10be7abfa7846e0.png" />
+<img alt="../_images/a796d45528c41a825ae8ca6b6f8bf1bbb0eb04853a751fe92030eda36d14f4c2.png" src="../_images/a796d45528c41a825ae8ca6b6f8bf1bbb0eb04853a751fe92030eda36d14f4c2.png" />
 </div>
 </div>
 <p>By altering the <code class="docutils literal notranslate"><span class="pre">resolution</span></code> parameter, we can generate grids using hexes of various sizes</p>
@@ -916,7 +916,7 @@ or<br />
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/cc60b9fb3a2b0f2a7906b2ffeca1bd5386fa54005b6633d38507190889ceacbf.png" src="../_images/cc60b9fb3a2b0f2a7906b2ffeca1bd5386fa54005b6633d38507190889ceacbf.png" />
+<img alt="../_images/52d2f67a3e34b42a6b4b386aaa20c942668d6b15a467468f6203f0b4d5b406a3.png" src="../_images/52d2f67a3e34b42a6b4b386aaa20c942668d6b15a467468f6203f0b4d5b406a3.png" />
 </div>
 </div>
 <p>and by using the <code class="docutils literal notranslate"><span class="pre">clip</span></code> parameter, we can ensure that the hexgrid is does not extend beyond the borders of the input geodataframe</p>
@@ -941,7 +941,7 @@ or<br />
 <div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><code>Text(0.5, 1.0, 'h3fy with clip')
 </code></pre></div>
 </div>
-<img alt="../_images/2cbde65b5cd7b65a92f4f7eea3c612468385371497b8f073f282e7cbe090188b.png" src="../_images/2cbde65b5cd7b65a92f4f7eea3c612468385371497b8f073f282e7cbe090188b.png" />
+<img alt="../_images/f75225d418b982576339d7f3777d9750fe4f199979a2b2b9827a6e2b941e8af6.png" src="../_images/f75225d418b982576339d7f3777d9750fe4f199979a2b2b9827a6e2b941e8af6.png" />
 </div>
 </div>
 <p>Notice, though, that we still have some sharp hexagonal edges, meaning the hexagon doesn’t <em>fully</em> cover the original source polygons. To force full coverage, we can use the <code class="docutils literal notranslate"><span class="pre">buffer</span></code> keyword (or, optionally, both <code class="docutils literal notranslate"><span class="pre">buffer</span></code> and <code class="docutils literal notranslate"><span class="pre">clip</span></code>).</p>
@@ -961,7 +961,7 @@ or<br />
 <div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><code>Text(0.5, 1.0, 'h3fy with buffer &amp; clip')
 </code></pre></div>
 </div>
-<img alt="../_images/06c9a9cefc424cdc2f58d0912af45d2c2260a51b736e78dfd630948901337058.png" src="../_images/06c9a9cefc424cdc2f58d0912af45d2c2260a51b736e78dfd630948901337058.png" />
+<img alt="../_images/3d97ad1c16f953d97277b66124fdbf07e7ce1ed54dc1c5898292c482f66eaa18.png" src="../_images/3d97ad1c16f953d97277b66124fdbf07e7ce1ed54dc1c5898292c482f66eaa18.png" />
 </div>
 </div>
 <h2 id="interpolating-to-a-hexgrid">Interpolating to a hexgrid<a class="headerlink" href="#interpolating-to-a-hexgrid" title="Link to this heading">¶</a></h2>
@@ -1004,7 +1004,7 @@ or<br />
 <div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><code>Text(0.5, 0.98, 'Spatial Interpolation with the PySAL $\\mathtt{tobler}$ package')
 </code></pre></div>
 </div>
-<img alt="../_images/5434abc485ed92280db4aa3c741af94862b2ba9ce2f88e409245c1b7b642ad96.png" src="../_images/5434abc485ed92280db4aa3c741af94862b2ba9ce2f88e409245c1b7b642ad96.png" />
+<img alt="../_images/cc251cae22695cd14c58fac2639664c300068fce8408a24b941286446f9f3e7d.png" src="../_images/cc251cae22695cd14c58fac2639664c300068fce8408a24b941286446f9f3e7d.png" />
 </div>
 </div>
 <h2 id="dealing-with-nan-values">Dealing with NaN Values<a class="headerlink" href="#dealing-with-nan-values" title="Link to this heading">¶</a></h2>
